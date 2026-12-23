@@ -7,12 +7,12 @@ description: Look up live Reworld community knowledge when building, debugging o
 
 ## Consult the live catalog
 
-Before implementing a mechanic, identify the game, build and mod runtime from the project. Look up the gameplay action (for example, NPC pickup) across mods. Search again when a test exposes an unfamiliar behavior or a session resumes on a different build. Send only public keywords and public release references. Respect requests to work offline.
+Before implementing a mechanic, identify the game, build and mod runtime from the project. Look up the gameplay action (for example, property ownership) across mods. Search again when a test exposes an unfamiliar behavior or a session resumes on a different build. Send only public keywords and public release references. Respect requests to work offline.
 
-Prefer a configured Reworld Code Mode MCP connection at `https://reworld.dev/mcp/code`. Use the client's OAuth flow. Read access is enough for research. If only `search` and `execute` are available, `search` discovers operations. Call it with `{}` for names or `{"query":"mechanics"}` for schemas. This `execute` call asks the live catalog for pickup mechanics.
+Prefer a configured Reworld Code Mode MCP connection at `https://reworld.dev/mcp/code`. Use the client's OAuth flow. Read access is enough for research. If only `search` and `execute` are available, `search` discovers operations. Call it with `{}` for names or `{"query":"mechanics"}` for schemas. This `execute` call asks the live catalog for property ownership mechanics.
 
 ```json
-{"code":"async rw => (await rw.mechanics({game:'gta6',query:'pickup'})).items.slice(0,5).map(({ref,summary})=>({ref,summary}))"}
+{"code":"async rw => (await rw.mechanics({game:'gta6',query:'ownership'})).items.slice(0,5).map(({ref,summary})=>({ref,summary}))"}
 ```
 
 Use `rw.games` to resolve IDs, `rw.wikis` for guides, `rw.read({ref})` for exact versions and `rw.knowledge({game})` for documentation. Follow `next` with `offset` when needed. Return only useful fields in `value`. Each call allows eight reads and 32K characters of output.

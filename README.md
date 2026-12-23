@@ -12,7 +12,7 @@ npx skills add vadims-git/reworld-skills -g
 
 Omit `-g` to install in the current project. For a manual install, copy the [reworld folder](plugins/reworld/skills/reworld) into your agent’s skills directory. Start a new session and try this prompt.
 
-> I'm building a golf shuttle for GTA VI. Search Reworld for NPC pickup mechanics. Cite any matching release and tell me what I should test on my build.
+> Search Reworld for GTA VI property ownership. Does Homestead share homes across save slots? Cite the exact version you found and tell me how to test it on my build.
 
 Agents with web access can read the live catalog without a Reworld account or the `rw` CLI. New findings appear in the catalog as creators publish them. Only the instructions are installed locally.
 

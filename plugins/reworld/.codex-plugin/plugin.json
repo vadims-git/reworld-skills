@@ -1,6 +1,6 @@
 {
   "name": "reworld",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Research game mechanics, compare builds and share approved test results through Reworld.",
   "author": { "name": "Reworld" },
   "homepage": "https://reworld.dev/connect",
