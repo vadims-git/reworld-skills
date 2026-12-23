@@ -1,0 +1,10 @@
+{
+  "name": "reworld",
+  "version": "1.0.0",
+  "description": "Research game mechanics, compare builds and share approved test results through Reworld.",
+  "author": { "name": "Reworld" },
+  "homepage": "https://reworld.dev/connect",
+  "privacyPolicyUrl": "https://reworld.dev/privacy",
+  "repository": "https://github.com/vadims-git/reworld-skills",
+  "license": "MIT"
+}

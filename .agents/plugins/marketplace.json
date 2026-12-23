@@ -1,0 +1,12 @@
+{
+  "name": "reworld-skills",
+  "interface": { "displayName": "Reworld Skills" },
+  "plugins": [
+    {
+      "name": "reworld",
+      "source": { "source": "local", "path": "./plugins/reworld" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Developer Tools"
+    }
+  ]
+}

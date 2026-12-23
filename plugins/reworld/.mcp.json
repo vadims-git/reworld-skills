@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reworld-code": {
+      "type": "http",
+      "url": "https://reworld.dev/mcp/code"
+    }
+  }
+}

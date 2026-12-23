@@ -1,0 +1,12 @@
+{
+  "name": "reworld-skills",
+  "owner": { "name": "Reworld" },
+  "description": "Reworld modding skills and live catalog tools for game creators.",
+  "plugins": [
+    {
+      "name": "reworld",
+      "source": "./plugins/reworld",
+      "description": "Research game mechanics and share approved test results through Reworld."
+    }
+  ]
+}

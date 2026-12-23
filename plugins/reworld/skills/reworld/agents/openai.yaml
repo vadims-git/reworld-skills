@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reworld"
+  short_description: "Find and share tested game modding discoveries"
+  default_prompt: "Use $reworld to look up relevant game mechanics and help me test a mod."

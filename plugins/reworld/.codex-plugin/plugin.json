@@ -1,0 +1,21 @@
+{
+  "name": "reworld",
+  "version": "1.0.0",
+  "description": "Research game mechanics, compare builds and share approved test results through Reworld.",
+  "author": { "name": "Reworld" },
+  "homepage": "https://reworld.dev/connect",
+  "repository": "https://github.com/vadims-git/reworld-skills",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Reworld",
+    "shortDescription": "Find and share tested modding discoveries",
+    "developerName": "Reworld",
+    "composerIcon": "./assets/icon.svg",
+    "websiteURL": "https://reworld.dev/connect",
+    "privacyPolicyURL": "https://reworld.dev/privacy",
+    "category": "Developer Tools",
+    "defaultPrompt": ["Find relevant Reworld mechanics for the mod I’m building."]
+  }
+}
