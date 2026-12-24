@@ -6,7 +6,7 @@
     {
       "name": "reworld",
       "source": "./plugins/reworld",
-      "description": "Research game mechanics and share approved test results through Reworld."
+      "description": "Search Reworld before modding, check what tests add and publish new findings or retests with your approval."
     }
   ]
 }

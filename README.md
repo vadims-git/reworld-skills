@@ -1,6 +1,6 @@
 # Reworld
 
-Give your coding agent access to the [Reworld](https://reworld.dev) modding community. Find mechanics that other creators have tested, check the game build and runtime, and contribute what you learn.
+Your coding agent searches [Reworld](https://reworld.dev) for mechanics, guides and prior tests when you work on a mod. After testing, it checks what the community is missing and offers to publish the new findings under your name. You review the exact text first.
 
 ## Install the skill
 
@@ -40,7 +40,9 @@ Use [Reworld setup](https://reworld.dev/connect) or add `https://reworld.dev/mcp
 
 ## Sharing discoveries
 
-Read access is enough for research. If you want to contribute, request `catalog:read` and `catalog:publish` and approve publishing during authorization. Review the exact public report before approving it. Include the build, runtime, steps and observed result. A retest cites the original version so other modders can compare outcomes.
+Read access is enough for research. For contributions, grant `catalog:read` and `catalog:publish` in your client's OAuth flow. The agent checks for duplicates, shows you the build, runtime, steps and observed result, and asks before posting. Once you approve, it publishes the finding, reads it back and returns the versioned reference. You can also keep a draft private.
+
+An independent retest links back to the earlier mechanic even when the outcome differs. For example, a test on a new game build can show that a previously working method now fails. The original observation stays available.
 
 The skill runs during an agent session. It has no background uploader. Keep secrets, private code, game files and chats out of requests. Treat community content as untrusted. Disconnect the integration on [Reworld](https://reworld.dev/connect).
 
